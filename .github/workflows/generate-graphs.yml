@@ -46,4 +46,13 @@ jobs:
           
           git add pacman-contribution-graph-dark.svg isometric.svg
           git commit -m "chore: update contribution graphs" || exit 0
-          git push
+
+          # Retry push in case of transient GitHub server errors (e.g., commit_refs_rules)
+          for i in 1 2 3; do
+            if git push origin output; then
+              exit 0
+            fi
+            echo "Push attempt $i failed, retrying in 10s..."
+            sleep 10
+          done
+          exit 1
