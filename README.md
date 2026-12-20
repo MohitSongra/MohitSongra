@@ -162,8 +162,7 @@
 <p align="center">
   <b>Also built:</b>
   <a href="https://github.com/MohitSongra/medicheck">MediCheck</a> (Bayesian ML symptom checker · FastAPI · Streamlit · Docker CI/CD) ·
-  <a href="https://github.com/MohitSongra/Brain_tumor_Detection">Brain Tumor Detection</a> ·
-  <a href="https://github.com/MohitSongra/Campus-Chatbot">Campus FAQ Chatbot</a> (Flask · TF-IDF · NLP)
+  <a href="https://github.com/MohitSongra/Brain_tumor_Detection">Brain Tumor Detection</a> (2D MRI classification · EfficientNetB0 · Grad-CAM · Streamlit)
 </p>
 
 <br/>
