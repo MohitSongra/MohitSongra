@@ -49,29 +49,38 @@
 
 ### Projects
 
-<!-- ⭐ Featured Open Source -->
-<h4 align="center">⭐ Featured Open Source</h4>
+<!-- ⭐ Featured Demo -->
+<h4 align="center">⭐ Featured Demo</h4>
 
 <table width="100%">
   <tr>
-    <td align="center">
-      <h3>🏥 GovHealth AI — Healthcare Policy Forecasting</h3>
+    <td width="50%" valign="middle" align="center">
+      <a href="https://mohitcodes.me/work/pixelsearch">
+        <img src="assets/pixelsearch-preview.gif" alt="PixelSearch on-device semantic photo search demo" width="100%"/>
+      </a>
+      <sub><i>Click to watch the full demo on mohitcodes.me</i></sub>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h3>🔍 PixelSearch</h3>
       <p>
-        <strong>AI decision-support dashboard &amp; RAG pipeline</strong> combining a <strong>FAISS</strong> vector index over <strong>1,115 pages</strong> of Indian government health-policy documents with local LLM Q&amp;A (<strong>LLaMA 3.1 8B / Ollama</strong>), interactive India health-risk maps, and scenario/fund-allocation simulators. Pairs <strong>Gradient Boosting</strong> regression (<code>R² = 0.87</code>) and a <strong>Random Forest</strong> model (<code>89.3% accuracy</code>) to forecast <strong>36-state</strong> medical infrastructure needs through 2028–29.
+        <strong>Private, offline on-device semantic photo search</strong> for Android built in Flutter with <strong>MobileCLIP-S1 (ONNX Runtime)</strong> and ML Kit — zero server dependency. Fuses semantic, lexical, and face-detection signals in SQLite/drift (verified indexing a <strong>1,916-photo library</strong> on-device, targeting sub-2s across 5,000+). <em>Basis of IEEE paper manuscript (2026).</em>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/LLaMA_3.1-04A5E5?style=flat-square&logo=meta&logoColor=white"/>
-        <img src="https://img.shields.io/badge/RAG-9b8cf1?style=flat-square"/>
-        <img src="https://img.shields.io/badge/FAISS-000000?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+        <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square"/>
+        <img src="https://img.shields.io/badge/MobileCLIP--S1-ff8fb3?style=flat-square"/>
+        <img src="https://img.shields.io/badge/ML_Kit-ffd166?style=flat-square"/>
       </p>
       <p>
-        <a href="https://github.com/MohitSongra/Healthcare-Policy-AI-Dashboard">
+        <a href="https://mohitcodes.me/work/pixelsearch">
+          <img src="https://img.shields.io/badge/View_Demo-ff8fb3?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+        </a>
+        &nbsp;
+        <a href="https://github.com/MohitSongra/PixelSearch">
           <img src="https://img.shields.io/badge/View_Repo-9b8cf1?style=for-the-badge&logo=github&logoColor=black"/>
         </a>
       </p>
-      <p><i>Star it if it helps! ⭐</i></p>
     </td>
   </tr>
 </table>
@@ -81,20 +90,20 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🔍 PixelSearch</h3>
+      <h3 align="center">🏥 GovHealth AI</h3>
       <p align="center">
-        <strong>Private, offline on-device semantic photo search</strong> for Android built in Flutter with <strong>MobileCLIP-S1 (ONNX Runtime)</strong> and ML Kit — zero server dependency. Fuses semantic, lexical, and face-detection signals in SQLite/drift (verified indexing a <strong>1,916-photo library</strong> on-device, targeting sub-2s across 5,000+). <em>Basis of IEEE paper manuscript (2026).</em>
+        <strong>Healthcare policy forecasting &amp; RAG dashboard</strong> combining a <strong>FAISS</strong> index over <strong>1,115 pages</strong> of Indian government health-policy documents with local LLM Q&amp;A (<strong>LLaMA 3.1 8B / Ollama</strong>), risk maps, and allocation simulators. Forecasts <strong>36-state</strong> medical needs through 2028–29 (Gradient Boosting <code>R² = 0.87</code>, Random Forest <code>89.3%</code>).
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-        <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square"/>
-        <img src="https://img.shields.io/badge/MobileCLIP--S1-ff8fb3?style=flat-square"/>
-        <img src="https://img.shields.io/badge/ML_Kit-ffd166?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LLaMA_3.1-04A5E5?style=flat-square&logo=meta&logoColor=white"/>
+        <img src="https://img.shields.io/badge/RAG-9b8cf1?style=flat-square"/>
+        <img src="https://img.shields.io/badge/FAISS-000000?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/MohitSongra/PixelSearch">
-          <img src="https://img.shields.io/badge/View_Repo-ff8fb3?style=for-the-badge&logo=github&logoColor=black"/>
+        <a href="https://github.com/MohitSongra/Healthcare-Policy-AI-Dashboard">
+          <img src="https://img.shields.io/badge/View_Repo-9b8cf1?style=for-the-badge&logo=github&logoColor=black"/>
         </a>
       </p>
     </td>
